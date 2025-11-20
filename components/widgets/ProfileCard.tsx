@@ -12,7 +12,7 @@ export function ProfileCard() {
             <h2 className="text-xl text-gray-500 mb-2 font-[family-name:var(--font-averia)]">Good Afternoon</h2>
             <h1 className="text-3xl text-gray-800 leading-tight font-[family-name:var(--font-averia)]">
                 I'm <span className="text-teal-500 relative inline-block">
-                    Suni
+                    xiaozhu
                     <svg className="absolute -bottom-1 left-0 w-full h-2 text-teal-200 -z-10" viewBox="0 0 100 10" preserveAspectRatio="none">
                         <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="4" fill="none" />
                     </svg>
