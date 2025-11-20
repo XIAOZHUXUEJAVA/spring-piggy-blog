@@ -11,12 +11,12 @@ export function WriteArticleButton() {
 
 export function LikeButton() {
     return (
-        <div className="relative">
-            <div className="absolute -top-3 -right-3 bg-pink-200 text-pink-600 text-[10px] font-bold px-1.5 py-0.5 rounded-full">
+        <div className="relative group">
+            <div className="absolute -top-2 -right-2 bg-[#ffebf5] text-[#ff4d9e] text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm z-10 border border-[#ffebf5] flex items-center justify-center min-w-[32px]">
                 2349
             </div>
-            <button className="w-12 h-12 rounded-full bg-white/60 backdrop-blur-md border border-white/40 flex items-center justify-center text-pink-400 shadow-sm hover:bg-white hover:scale-105 transition-all">
-                <Heart className="w-6 h-6 fill-pink-400" />
+            <button className="w-14 h-14 rounded-full bg-white flex items-center justify-center text-[#ff4d9e] shadow-[0_4px_12px_rgba(0,0,0,0.05)] hover:shadow-md hover:scale-105 transition-all duration-300">
+                <Heart className="w-6 h-6 fill-[#ff4d9e]" />
             </button>
         </div>
     );

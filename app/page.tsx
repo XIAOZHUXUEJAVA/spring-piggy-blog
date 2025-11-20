@@ -8,6 +8,7 @@ import { SocialLinks } from "@/components/widgets/SocialLinks";
 import { RecommendationCard } from "@/components/widgets/RecommendationCard";
 import { MusicWidget } from "@/components/widgets/MusicWidget";
 import { WriteArticleButton, LikeButton } from "@/components/widgets/ActionButtons";
+import { PersonalSpaceWidget } from "@/components/widgets/PersonalSpaceWidget";
 import { GripHorizontal } from "lucide-react";
 
 export default function Home() {
@@ -40,9 +41,8 @@ export default function Home() {
             <div className="w-[200px]">
               <RecommendationCard />
             </div>
-            {/* Placeholder for potential future widget or empty space to match design */}
-            <div className="flex-1 rounded-[32px] border-2 border-dashed border-gray-200/50 flex items-center justify-center text-gray-300 text-xs font-medium">
-              Coming Soon
+            <div className="flex-1">
+              <PersonalSpaceWidget />
             </div>
           </div>
         </div>

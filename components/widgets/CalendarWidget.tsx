@@ -14,7 +14,7 @@ export function CalendarWidget() {
     return (
         <Card className="h-full p-6 flex flex-col">
             <div className="text-sm text-gray-500 mb-4 font-medium">2025/11/19 周三</div>
-            <div className="grid grid-cols-7 gap-1 text-center text-xs text-gray-400 mb-2">
+            <div className="grid grid-cols-7 gap-1 text-center text-xs text-gray-400 mb-2 px-2">
                 {days.map(d => <div key={d}>{d}</div>)}
             </div>
             <div className="grid grid-cols-7 gap-y-2 gap-x-1 text-center text-sm text-gray-600 flex-1 content-center px-2">

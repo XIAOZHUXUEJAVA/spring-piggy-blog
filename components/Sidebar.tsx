@@ -39,7 +39,7 @@ export function Sidebar() {
                     <button
                         key={index}
                         className={cn(
-                            "flex items-center gap-3 px-4 py-3.5 rounded-[20px] text-sm font-bold transition-all duration-200",
+                            "flex items-center gap-3 px-4 py-3.5 rounded-[20px] text-base font-bold transition-all duration-200",
                             item.active
                                 ? "bg-white text-teal-500 shadow-sm shadow-teal-100/50"
                                 : "text-gray-400 hover:bg-white/40 hover:text-gray-600"
