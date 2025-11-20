@@ -2,11 +2,12 @@ import { Card } from "@/components/ui/Card";
 import { BookOpen, LayoutGrid, Smile, Star, Globe } from "lucide-react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import Link from "next/link";
 
 const menuItems = [
-    { icon: BookOpen, label: "近期文章", active: true },
-    { icon: LayoutGrid, label: "我的项目", active: false },
-    { icon: Smile, label: "关于网站", active: false },
+    { icon: BookOpen, label: "近期文章", active: true, href: "https://piggyblog.xyz/blog" },
+    { icon: LayoutGrid, label: "我的项目", active: false, href: "https://piggyblog.xyz/projects" },
+    { icon: Smile, label: "关于网站", active: false, href: "/about" },
     { icon: Star, label: "推荐分享", active: false },
     { icon: Globe, label: "优秀博客", active: false },
 ];
@@ -41,20 +42,39 @@ export function Sidebar() {
 
                 {/* Menu Items */}
                 <nav className="flex flex-col gap-1 mt-2">
-                    {menuItems.map((item, index) => (
-                        <button
-                            key={index}
-                            className={cn(
-                                "flex items-center gap-3 px-4 py-3.5 rounded-[20px] text-base font-bold transition-all duration-200",
-                                item.active
-                                    ? "bg-white text-teal-500 shadow-sm shadow-teal-100/50"
-                                    : "text-gray-400 hover:bg-white/40 hover:text-gray-600"
-                            )}
-                        >
-                            <item.icon className={cn("w-5 h-5", item.active ? "text-teal-500" : "text-gray-400")} strokeWidth={2.5} />
-                            {item.label}
-                        </button>
-                    ))}
+                    {menuItems.map((item, index) => {
+                        const commonClasses = cn(
+                            "flex items-center gap-3 px-4 py-3.5 rounded-[20px] text-base font-bold transition-all duration-200 w-full",
+                            item.active
+                                ? "bg-white text-teal-500 shadow-sm shadow-teal-100/50"
+                                : "text-gray-400 hover:bg-white/40 hover:text-gray-600"
+                        );
+
+                        if (item.href) {
+                            const isExternal = item.href.startsWith('http');
+                            return (
+                                <Link
+                                    key={index}
+                                    href={item.href}
+                                    target={isExternal ? "_blank" : undefined}
+                                    className={commonClasses}
+                                >
+                                    <item.icon className={cn("w-5 h-5", item.active ? "text-teal-500" : "text-gray-400")} strokeWidth={2.5} />
+                                    {item.label}
+                                </Link>
+                            );
+                        }
+
+                        return (
+                            <button
+                                key={index}
+                                className={commonClasses}
+                            >
+                                <item.icon className={cn("w-5 h-5", item.active ? "text-teal-500" : "text-gray-400")} strokeWidth={2.5} />
+                                {item.label}
+                            </button>
+                        );
+                    })}
                 </nav>
             </div>
         </Card>

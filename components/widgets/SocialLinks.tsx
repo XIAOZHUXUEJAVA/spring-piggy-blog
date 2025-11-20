@@ -1,13 +1,18 @@
 import { Card } from "@/components/ui/Card";
 import { Github, Mail } from "lucide-react";
+import Link from "next/link";
 
 export function SocialLinks() {
     return (
         <div className="flex gap-3 h-full">
-            <button className="flex-1 bg-gray-900 text-white rounded-2xl px-4 py-3 flex items-center justify-center gap-2 font-bold text-sm shadow-lg shadow-gray-300 hover:scale-105 transition-transform active:scale-95 min-w-0">
+            <Link
+                href="https://github.com/XIAOZHUXUEJAVA/"
+                target="_blank"
+                className="flex-1 bg-gray-900 text-white rounded-2xl px-4 py-3 flex items-center justify-center gap-2 font-bold text-sm shadow-lg shadow-gray-300 hover:scale-105 transition-transform active:scale-95 min-w-0"
+            >
                 <Github className="w-5 h-5 shrink-0" />
                 <span className="truncate">Github</span>
-            </button>
+            </Link>
             <button className="flex-1 bg-[#eaf5ff] text-[#1e80ff] rounded-2xl px-4 py-3 flex items-center justify-center gap-2 font-bold text-sm shadow-sm hover:bg-blue-100 transition-colors active:scale-95 min-w-0">
                 <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M11.64 5.93l1.43 1.13-4.96 5.61-1.43-1.13 4.96-5.61zm-3.53 10.74l1.43 1.13-4.96 5.61-1.43-1.13 4.96-5.61zm12.36-10.74l1.43 1.13-4.96 5.61-1.43-1.13 4.96-5.61z" />
